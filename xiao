@@ -1,0 +1,31 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+< meta charset="utf-8" />
+< html xmlns = " http://www。w3。org/1999/XHTML " >
+< head >
+< meta http-equiv = " Content-Type " Content = " text/html；charset=gb2312"/>
+<标题> 404 -找不到文件或目录</title >
+
+< style type="text/css " >
+<!--
+正文{边距:0；font-size:. 7em；字体系列:Verdana，Arial，Helvetica，无衬线；背景:# EEEEEE}
+fieldset { padding:0 15px 10px 15px；}
+h1 { font-size:2.4 em；边距:0；颜色:# FFF；}
+H2 { font-size:1.7 em；边距:0；颜色:# CC0000}
+H3 { font-size:1.2 em；边距:10px 0 0颜色:# 000000；}
+# header {宽度:96%；边距:0 0 0；填充:6px 2% 6px 2%；font-family:“投石机MS”，Verdana，无衬线；颜色:# FFF；
+背景色:# 555555；}
+# content { margin:0 0 0 2%；位置:相对；}
+。内容-容器{背景:# FFF；宽度:96%；边距-顶部:8px填充:10px位置:相对；}
+-->
+</style >
+</head >
+<正文>
+< div id="header"><h1 >服务器错误</h1></div >
+< div id="content " >
+< div class="content-container " > <字段集>
+< h2>404 -找不到文件或目录</h2 >
+< h3 >您要查找的资源可能已被删除,已更改名称或者暂时不可用. h </H3 >
+</fieldset></div >
+</div >
+</body >
+</html >
